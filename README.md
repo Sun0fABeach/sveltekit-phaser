@@ -39,7 +39,7 @@ awesome-svelte</a>.
 ## Converting into your own repository
 
 If you want to maintain your own repo based on this boilerplate, you first need
-to detach it from this repo. Here is what you need to do:
+to detach it from this repo:
 
 1. Edit these files and enter your own project info
    - _package.json_
@@ -49,6 +49,7 @@ to detach it from this repo. Here is what you need to do:
 2. Delete _LICENSE_ (and perhaps add your own)
 
 3. Reinitialize git
+
 <pre><code>rm -rf .git
 git init
 git add .
@@ -83,7 +84,7 @@ following reasons:
 - The official template does not cleanly separate Phaser from Svelte code. Svelte components
   should not call Phaser functions and vice versa. Any communication between the two frameworks
   should be handled via EventBus or a shared Svelte store. Not following this principle will result
-  in hard to comprehend spaghetti code.
+  in spaghetti code.
 - A template should not contain too much boilerplate or example code that one has to delete.
-- Linting, automatic code formatting and Tailwind are a must-have in any of my frontend projects and
-  should therefore be included in a template that I want to use myself.
+- Personal preference: Linting, automatic code formatting and Tailwind are a must-have in any of my
+  frontend projects and should therefore be included in a template that I would want to use.

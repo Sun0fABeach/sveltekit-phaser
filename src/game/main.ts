@@ -1,7 +1,7 @@
 import Phaser from 'phaser'
-import BootScene from '@/game/scenes/boot'
-import PlayScene from '@/game/scenes/play'
 export type { Game } from 'phaser'
+import BootScene from '#game/scenes/boot.ts'
+import PlayScene from '#game/scenes/play.ts'
 
 function launch(containerId: string) {
 	return new Phaser.Game({

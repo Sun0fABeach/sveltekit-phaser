@@ -1,4 +1,4 @@
-{#await import('$lib/components/phaser-container.svelte')}
+{#await import('#lib/components/phaser-container.svelte')}
 	<div class="font-monospace text-3xl">Downloading ...</div>
 {:then { default: PhaserContainer }}
 	<PhaserContainer />
